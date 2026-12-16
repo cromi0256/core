@@ -1,4 +1,4 @@
-2026-12-08 004 SHAPiq
+2026-12-09 004 SHAPiq
 
 # SHAPiq
 [공식 페이지](https://shapiq.readthedocs.io/en/latest/index.html)
